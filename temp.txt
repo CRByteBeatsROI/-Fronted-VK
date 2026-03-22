@@ -1,0 +1,16 @@
+C:\Users\calvi\Desktop\kinopoisk-app\vite.config.ts
+C:\Users\calvi\Desktop\kinopoisk-app\src\test-api.ts
+C:\Users\calvi\Desktop\kinopoisk-app\src\hooks\useInfiniteScroll.ts
+C:\Users\calvi\Desktop\kinopoisk-app\src\hooks\useMovies.ts
+C:\Users\calvi\Desktop\kinopoisk-app\src\services\api.ts
+C:\Users\calvi\Desktop\kinopoisk-app\src\types\movie.ts
+C:\Users\calvi\Desktop\kinopoisk-app\src\App.tsx
+C:\Users\calvi\Desktop\kinopoisk-app\src\main.tsx
+C:\Users\calvi\Desktop\kinopoisk-app\src\components\Modal\Modal.tsx
+C:\Users\calvi\Desktop\kinopoisk-app\src\components\MovieCard\MovieCard.tsx
+C:\Users\calvi\Desktop\kinopoisk-app\src\context\CompareContext.tsx
+C:\Users\calvi\Desktop\kinopoisk-app\src\context\FavoritesContext.tsx
+C:\Users\calvi\Desktop\kinopoisk-app\src\pages\Compare\Compare.tsx
+C:\Users\calvi\Desktop\kinopoisk-app\src\pages\Favorites\Favorites.tsx
+C:\Users\calvi\Desktop\kinopoisk-app\src\pages\Home\Home.tsx
+C:\Users\calvi\Desktop\kinopoisk-app\src\pages\MovieDetails\MovieDetails.tsx
